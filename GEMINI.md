@@ -3,7 +3,7 @@ AI workout planner: log sets, progress training, adapt to missed, shortened or b
 Backend and AI logic matter most; keep the UI minimal and usable on a phone.
 
 ## Stack
-Java 25, Spring Boot 4.x, Maven wrapper, Spring MVC, Thymeleaf, Bootstrap,
+Java 21, Spring Boot 4.x, Maven wrapper, Spring MVC, Thymeleaf, Bootstrap,
 Spring Security, Spring Data JPA, PostgreSQL, Flyway, JUnit.
 
 ## Commands (Windows: use mvnw.cmd)
