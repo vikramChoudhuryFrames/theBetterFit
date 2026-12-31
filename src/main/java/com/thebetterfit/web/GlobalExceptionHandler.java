@@ -25,7 +25,7 @@ public class GlobalExceptionHandler {
 		throw ex;
 	}
 
-	@ExceptionHandler(NoResourceFoundException.class)
+	@ExceptionHandler(NoResourceFoundException.class) //404 error handler
 	public String handleNotFound(
 			NoResourceFoundException ex,
 			HttpServletRequest request,
