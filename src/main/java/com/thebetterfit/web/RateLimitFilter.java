@@ -120,6 +120,11 @@ public class RateLimitFilter extends OncePerRequestFilter {
 		return requestsByIp.size();
 	}
 
+	public void clear() {
+		requestsByIp.clear();
+		lastCleanupMillis.set(clock.millis());
+	}
+
 	private static void pruneOlderThan(Deque<Long> timestamps, long cutoff) {
 		while (!timestamps.isEmpty() && timestamps.peekFirst() <= cutoff) {
 			timestamps.pollFirst();
